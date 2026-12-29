@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(void){
     //This is use to display/print the word"hello world"
-    printf("Hello World");
+    printf("Hello World\n");
     return 0;
 }
